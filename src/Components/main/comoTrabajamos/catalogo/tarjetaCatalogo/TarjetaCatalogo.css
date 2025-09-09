@@ -1,0 +1,113 @@
+.tarjeta-producto {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 10px 28px rgba(0,0,0,.08);
+  transition: transform .2s ease, box-shadow .2s ease;
+  max-width: 340px;
+}
+
+.tarjeta-producto:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 48px rgba(0,0,0,.15);
+}
+
+.tarjeta-producto__media img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  display: block;
+}
+
+.tarjeta-producto__body {
+  padding: 18px;
+}
+
+.tarjeta-producto__body h3 {
+  margin: 0 0 8px;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #1c1b1b;
+}
+
+.tarjeta-producto__body p {
+  margin: 0 0 12px;
+  color: rgba(28,27,27,.75);
+  line-height: 1.6;
+}
+
+.tarjeta-producto__lista {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 16px;
+}
+
+.tarjeta-producto__lista li {
+  margin-bottom: 6px;
+  color: #444;
+  font-size: .95rem;
+  position: relative;
+  padding-left: 18px;
+}
+
+.tarjeta-producto__lista li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #f36a6a;
+}
+
+.tarjeta-producto__btn {
+  width: 100%;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: #fff;
+  cursor: pointer;
+  background: linear-gradient(90deg, #f6a97d, #c49de1);
+  transition: transform .2s ease;
+}
+
+.tarjeta-producto__btn:hover {
+  transform: scale(1.03);
+}
+
+.tarjeta-producto__media {
+  margin: 0;
+  width: 100%;
+  height: 260px;          /* o usa aspect-ratio */
+  overflow: hidden;       /* recorta imagen al borde redondeado */
+  position: relative;     /* necesario para el overlay */
+  border-radius: 12px 12px 0 0; /* opcional, para esquinas redondeadas */
+}
+
+/* Imagen */
+.tarjeta-producto__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease; /* animación suave */
+}
+
+/* Overlay oscuro */
+.tarjeta-producto__media::after {
+  content: "";
+  position: absolute;
+  inset: 0; /* top:0, right:0, bottom:0, left:0 */
+  background: rgba(0, 0, 0, 0);    /* transparente por defecto */
+  transition: background 0.4s ease;
+}
+
+/* Hover efecto */
+.tarjeta-producto__media:hover img {
+  transform: scale(1.1); /* zoom */
+}
+
+.tarjeta-producto__media:hover::after {
+  background: rgba(0, 0, 0, 0.35); /* se oscurece */
+}

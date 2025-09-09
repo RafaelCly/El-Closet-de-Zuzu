@@ -6,6 +6,7 @@ export default function ComoTrabajamos() {
   return (
     <div id="comoTrabajamos" className="como-trabajamos">
       <h2>¿Cómo <span className="grad">trabajamos?</span></h2>
+      <p className="parrafo">Un proceso simple y personalizado para crear el vestido perfecto para tu princesa</p>
       <div className="tarjetas">
         {pasos.map((paso, index) => (
           <Tarjeta

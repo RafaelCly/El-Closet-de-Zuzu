@@ -8,9 +8,15 @@
 .como-trabajamos h2 {
   font-size: clamp(2rem, 4.2vw, 3rem);
   text-align: center;
-  margin: 0 0 2.5rem 0;
   font-weight: 800;
   color: #2a2221;
+}
+
+.parrafo {
+  font-size: clamp(1rem, 2.5vw, 1.25rem);
+  color: #555;
+  margin-bottom: 2rem;
+  margin-top: -1.5rem;
 }
 
 .como-trabajamos h2 .grad {

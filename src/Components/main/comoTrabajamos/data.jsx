@@ -2,6 +2,9 @@ import img1 from "../../../assets/imgComoTrabajamos/1.png";
 import img2 from "../../../assets/imgComoTrabajamos/2.png";
 import img3 from "../../../assets/imgComoTrabajamos/3.png";
 import img4 from "../../../assets/imgComoTrabajamos/4.png";
+import Bautizo from "../../../assets/Catalogo/Bautizo.png";
+import PrimeraComunion from "../../../assets/Catalogo/PrimeraComunion.png";
+import Promocion from "../../../assets/Catalogo/Promocion.png";
 
 const pasos = [
   {
@@ -26,6 +29,43 @@ const pasos = [
   }
 ];
 
-export default pasos;
+const catalog = [
+  {
+    imagen: Promocion,
+    titulo: "Vestidos de Promoción",
+    descripcion: "Elegantes y modernos vestidos para que luzcas espectacular en tu noche de promoción.",
+    caracteristicas: [
+      "Variedad de estilos y colores",
+      "Materiales de alta calidad",
+      "Diseños personalizados"
+    ],
+    botonTexto: "Consultar precio"
+  },
+  {
+    imagen: Bautizo,
+    titulo: "Vestidos de Bautizo",
+    descripcion: "Vestidos adorables y cómodos para que tu bebé luzca hermoso en su bautizo.",
+    caracteristicas: [
+      "Diseños tiernos y elegantes",
+      "Materiales suaves y transpirables",
+      "Opciones personalizadas"
+    ],
+    botonTexto: "Consultar precio"
+  },
+  {
+    imagen: PrimeraComunion,
+    titulo: "Vestidos de Primera Comunión",
+    descripcion: "Vestidos clásicos y delicados para que tu hija luzca hermosa en su día especial.",
+    caracteristicas: [
+      "Diseños elegantes y atemporales",
+      "Materiales suaves y cómodos",
+      "Opciones personalizadas"
+    ],
+    botonTexto: "Consultar precio"
+  }
+];    
+
+export default pasos ;
+export { catalog };
 
 
