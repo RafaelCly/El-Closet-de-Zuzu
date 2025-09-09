@@ -1,0 +1,229 @@
+/* Sección completa con fondo degradado */
+.inicio {
+  display: flex;
+  padding: 9rem 0;
+  align-items: center;
+  /* degradado tipo peach -> rosa -> lila como la imagen */
+  background: linear-gradient(135deg, #f6a97d 0%, #f0a4a4 45%, #c49de1 100%);
+}
+
+/* Contenedor centrado y con separación */
+.hero {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(2rem, 5vw, 6rem);
+  padding-inline: clamp(1rem, 6vw, 7rem);
+}
+
+/* Columna izquierda (texto) */
+.content {
+  flex: 1 1 50%;
+  text-align: left;
+}
+
+.content h1 {
+  font-size: clamp(2.6rem, 6vw, 5.2rem);
+  line-height: 1.05;
+  font-weight: 800;
+  color: #2a2221;
+  margin: 0 0 1rem 0;
+}
+
+.content .sp {
+  /* texto con gradiente */
+  background: linear-gradient(90deg, #f0b6ff 0%, #a88cff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  background: linear-gradient(270deg, #ffb347, #ff6f91, #a18cd1, #ffb347);
+  background-size: 600% 600%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientMove 5s ease-in-out infinite;
+}
+
+.content p {
+  font-size: clamp(1.05rem, 2.2vw, 1.6rem);
+  color: rgba(42, 34, 33, 0.7);
+  margin: 0 0 1.6rem 0;
+}
+
+/* Botones */
+.cta {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.9rem 1.3rem;
+  border-radius: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform .15s ease, box-shadow .15s ease, background .2s ease, color .2s ease;
+}
+
+.btn-gradient {
+  background: linear-gradient(90deg, #f3a7a1 0%, #c5a3f1 100%);
+  color: #ffffff;
+  box-shadow: 0 8px 22px rgba(197, 163, 241, .35);
+}
+
+.btn-gradient:hover { transform: translateY(-2px); }
+
+.btn-outline {
+  background: rgba(255, 255, 255, .2);
+  border: 2px solid #f7c9d1;
+  color: #b0213a;
+  backdrop-filter: blur(2px);
+}
+
+.btn-outline:hover {
+  background: #ffffff;
+}
+
+/* Columna derecha (imagen) */
+.media {
+  position: relative;
+  flex: 1 1 50%;
+  display: grid;
+  place-items: center;
+}
+
+.media img {
+  width: min(680px, 90%);
+  border-radius: 26px;
+  display: block;
+  object-fit: cover;
+  box-shadow: 0 20px 60px rgba(0,0,0,.25);
+}
+
+/* Burbujas decorativas translúcidas */
+.bubble {
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, .35);
+  backdrop-filter: blur(6px);
+}
+
+.bubble.b1 { top: -18px; left: 36px; }
+.bubble.b2 { right: 24px; bottom: -14px; }
+
+/* Botón flotante de WhatsApp */
+.fab-whatsapp {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  width: 64px;
+  height: 64px;
+  border-radius: 999px;
+  background: #25D366;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 12px 28px rgba(37, 211, 102, .45);
+  transition: transform .15s ease;
+}
+
+.fab-whatsapp:hover { transform: translateY(-3px) scale(1.03); }
+
+/* Responsivo */
+@media (max-width: 980px) {
+  .hero { flex-direction: column; text-align: center; }
+  .content { text-align: center; }
+  .cta { justify-content: center; }
+  .bubble.b1, .bubble.b2 { transform: scale(.85); }
+}
+
+/* Imagen */
+.media img {
+  width: min(680px, 90%);
+  border-radius: 26px;
+  display: block;
+  object-fit: cover;
+  box-shadow: 0 20px 60px rgba(0,0,0,.25);
+  animation: float 6s ease-in-out infinite; /* 👈 animación flotante */
+}
+
+/* Círculos decorativos más pequeños */
+.bubble {
+  position: absolute;
+  width: 70px;   /* 👈 más pequeño */
+  height: 70px;  /* 👈 más pequeño */
+  border-radius: 999px;
+  background: rgba(255, 255, 255, .35);
+  backdrop-filter: blur(6px);
+  animation: float 8s ease-in-out infinite; /* 👈 también flotan */
+}
+
+.bubble.b1 { top: -12px; left: 26px; animation-delay: 1s; }
+.bubble.b2 { right: 18px; bottom: -10px; animation-delay: 3s; }
+
+/* Animación flotante */
+@keyframes float {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(-12px); } /* 👈 sube */
+  100% { transform: translateY(0); }     /* 👈 vuelve */
+}
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.inicio ionicons {
+  font-size: 32px;
+  color: rgb(255, 7, 7);
+}
+
+/* Botón flotante de WhatsApp */
+.fab-whatsapp {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  width: 64px;
+  height: 64px;
+  border-radius: 999px;
+  background: #25D366;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 12px 28px rgba(37, 211, 102, .45);
+  z-index: 999;
+  text-decoration: none;
+  animation: floatY 6s ease-in-out infinite; /* 👈 animación flotante */
+  transition: transform .15s ease;
+}
+
+.fab-whatsapp ion-icon {
+  font-size: 32px; /* tamaño del icono */
+  color: #ededed;
+  z-index: 1000;
+}
+
+.fab-whatsapp:hover {
+  transform: translateY(-3px) scale(1.05);
+}
+
+/* Movimiento suave arriba/abajo */
+@keyframes floatY {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(-12px); }
+  100% { transform: translateY(0); }
+}
+
+

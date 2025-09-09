@@ -1,0 +1,54 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 6rem;
+  background: #f7d7c4; /* color piel suave */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 90%;
+  z-index: 100;
+}
+
+.header__title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 0;
+  background: linear-gradient(270deg, #ffb347, #ff6f91, #a18cd1, #ffb347);
+  background-size: 600% 600%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  animation: gradientMove 5s ease-in-out infinite;
+}
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.navegacion {
+  display: flex;
+  gap: 2rem;
+}
+
+.navegacion__link {
+  text-decoration: none;
+  color: #7a4a2f;
+  font-size: 1.1rem;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.navegacion__link:hover {
+  color: #b86b3c;
+}

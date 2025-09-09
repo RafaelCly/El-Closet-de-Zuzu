@@ -1,0 +1,38 @@
+
+.como-trabajamos {
+  padding: 20px;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.como-trabajamos h2 {
+  font-size: clamp(2rem, 4.2vw, 3rem);
+  text-align: center;
+  margin: 0 0 2.5rem 0;
+  font-weight: 800;
+  color: #2a2221;
+}
+
+.como-trabajamos h2 .grad {
+  background: linear-gradient(90deg, #f0b6ff 0%, #a88cff 100%);
+  -webkit-background-clip: text; background-clip: text;
+  color: transparent;
+}
+
+.tarjetas {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+  gap: 1rem;
+}
+
+.tarjetas .tarjeta {
+  flex: 1;
+  margin: 0 10px;
+}
+.tarjetas .tarjeta:first-child {
+  margin-left: 0;
+}
+.tarjetas .tarjeta:last-child {
+  margin-right: 0;
+}

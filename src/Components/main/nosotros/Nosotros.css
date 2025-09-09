@@ -1,0 +1,106 @@
+/* Sección completa con fondo degradado */
+/* Suaviza el anclaje si usas #nosotros desde el navbar */
+#nosotros { scroll-margin-top: 80px; }
+
+/* Fondo y espaciado en línea con tu estilo */
+.nosotros {
+  padding: clamp(3rem, 7vw, 6rem) 0 clamp(4rem, 9vw, 8rem);
+  background: linear-gradient(180deg, #fff3e9 0%, #eadcf3 100%);
+}
+
+.nosotros .wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-inline: clamp(1rem, 6vw, 7rem);
+}
+
+.title {
+  font-size: clamp(2rem, 4.2vw, 3rem);
+  text-align: center;
+  margin: 0 0 2.5rem 0;
+  font-weight: 800;
+  color: #2a2221;
+}
+.title .grad {
+  background: linear-gradient(90deg, #f0b6ff 0%, #a88cff 100%);
+  -webkit-background-clip: text; background-clip: text;
+  color: transparent;
+}
+
+.about {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr; /* galería / texto */
+  gap: clamp(1.5rem, 4vw, 4rem);
+  align-items: start;
+}
+
+/* -------- Galería -------- */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: clamp(10px, 2vw, 18px);
+}
+
+.card {
+  border-radius: 20px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 18px 40px rgba(0,0,0,.12);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 24px 60px rgba(0,0,0,.16);
+}
+.card img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+/* Variantes para un layout dinámico */
+.card.tall { grid-row: span 2; }           /* tarjeta alta en 2 filas */
+.card.wide { grid-column: span 2; aspect-ratio: 16/9; } /* tarjeta ancha */
+
+/* -------- Texto -------- */
+.copy h3 {
+  font-size: clamp(1.4rem, 2.3vw, 1.8rem);
+  margin: 0 0 .8rem 0;
+  font-weight: 800;
+  color: #2a2221;
+}
+.copy p {
+  color: rgba(42, 34, 33, .78);
+  line-height: 1.75;
+  margin: 0 0 1rem;
+}
+
+/* Stats */
+.stats {
+  list-style: none; padding: 1.8rem 0 0; margin: 0;
+  display: grid; grid-template-columns: repeat(2, minmax(140px, 1fr));
+  gap: clamp(1rem, 4vw, 3rem);
+  text-align: center; align-items: center;
+}
+.stats .num {
+  display: block;
+  font-weight: 800;
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  line-height: 1;
+  background: linear-gradient(90deg, #ffa9a1 0%, #c5a3f1 100%);
+  -webkit-background-clip: text; background-clip: text;
+  color: transparent;
+  margin-bottom: .4rem;
+}
+.stats .label {
+  color: rgba(42, 34, 33, .7);
+  font-size: clamp(.9rem, 1.6vw, 1rem);
+}
+
+/* -------- Responsive -------- */
+@media (max-width: 1024px) {
+  .about { grid-template-columns: 1fr; }
+  .gallery { order: -1; }      /* en mobile, imagen primero */
+  .card.tall { grid-row: auto; }
+}
