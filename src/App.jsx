@@ -7,6 +7,9 @@ import Inicio from './Components/main/inicio/Inicio.jsx'
 import Nosotros from './Components/main/nosotros/Nosotros.jsx'
 import ComoTrabajamos from './Components/main/comoTrabajamos/ComoTrabajamos.jsx'
 import Catalogo from './Components/main/comoTrabajamos/catalogo/Catalogo.jsx'
+import Personaliza from './Components/main/personaliza/Personaliza.jsx'
+import Contacto from './Components/contacto/Contacto.jsx'
+import Footer from './Components/footer/Footer.jsx'
 
 function App() {
   return (
@@ -16,6 +19,9 @@ function App() {
       <Nosotros id="nosotros" />
       <ComoTrabajamos id="comoTrabajamos" />
       <Catalogo id="catalogo" />
+      <Personaliza id="personaliza" />
+      <Contacto id="contacto" />
+      <Footer />
     </>
   )
 }

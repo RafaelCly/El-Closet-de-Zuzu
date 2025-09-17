@@ -1,0 +1,146 @@
+.contacto-container {
+  margin: 0 auto;
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  padding: 20px;
+    background: linear-gradient(135deg, #f9f0ff 0%, #ffffff 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.contacto-title {
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 2.5rem;
+  color: #333;
+}
+
+.contacto-subtitle {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 20px;
+  margin-top: 1.5rem;
+}
+
+.contacto-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 25px;
+  text-align: left;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  width: 500px;   
+}
+
+.contacto-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.card-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.card-text {
+  font-size: 14px;
+  margin-bottom: 18px;
+  color: #555;
+  line-height: 1.5;
+}
+
+/* --- BOTÓN WHATSAPP --- */
+.btn-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #25d366;
+  color: #fff;
+  padding: 12px 18px;
+  border-radius: 10px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.2s ease, background 0.3s ease;
+  font-size: 15px;
+}
+
+.btn-whatsapp:hover {
+  background: #1ebe5d;
+  transform: scale(1.05);
+}
+
+.btn-whatsapp ion-icon {
+  font-size: 20px;
+}
+
+/* --- LISTA DE INFORMACIÓN --- */
+.info-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  color: #555;
+}
+
+.info-list li {
+  margin-bottom: 10px;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.info-list ion-icon {
+  font-size: 18px;
+  color: #666;
+}
+
+/* --- BOTONES DE REDES --- */
+.social-buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn-social {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+  transition: transform 0.2s ease, opacity 0.3s ease;
+}
+
+.btn-social ion-icon {
+  font-size: 18px;
+}
+
+/* Colores por red */
+.btn-social.instagram {
+  background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+}
+
+.btn-social.facebook {
+  background: #1877f2;
+}
+
+.btn-social:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+

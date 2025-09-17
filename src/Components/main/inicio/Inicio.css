@@ -35,11 +35,11 @@
 
 .content .sp {
   /* texto con gradiente */
-  background: linear-gradient(90deg, #f0b6ff 0%, #a88cff 100%);
+  background: linear-gradient(90deg, #b617de78 0%, #a98cff87 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  background: linear-gradient(270deg, #ffb347, #ff6f91, #a18cd1, #ffb347);
+  background: linear-gradient(270deg, #e78c0c, #ff6f917b, #a18cd179, #1eca438d);
   background-size: 600% 600%;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
